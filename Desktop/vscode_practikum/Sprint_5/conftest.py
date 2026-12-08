@@ -1,12 +1,13 @@
 import pytest
 from selenium import webdriver
+from locators import Locators
 import random
 
 #Открыть браузер и зайти на сайт:
 @pytest.fixture
 def driver():
     driver = webdriver.Chrome()
-    driver.get("https://stellarburgers.education-services.ru/")
+    driver.get(Locators.SB_URL)
     
     yield driver
     driver.quit()

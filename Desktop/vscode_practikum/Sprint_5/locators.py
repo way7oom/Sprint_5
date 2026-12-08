@@ -1,6 +1,7 @@
 from selenium.webdriver.common.by import By
 
 class Locators:
+    SB_URL = "https://stellarburgers.education-services.ru/"
     #ОБЩИЕ ЭЛЕМЕНТЫ
     LOGIN_MAIN_BTN = (By.XPATH, "//button[text()='Войти в аккаунт']") #Кнопка на главной
     PERSONAL_ACCOUNT_BTN = (By.XPATH, "//a[@href='/account']") #Кнопка "Личный кабинет" в шапке
@@ -11,7 +12,7 @@ class Locators:
     BURGER = (By.XPATH, "//h1[text()='Соберите бургер']") #Переход на главную страницу
     LOGO_BTN = (By.XPATH, "//div[contains(@class, 'AppHeader_header__logo')]/a") #Переход по кнопке логотипа на главную страницу
     LOGOUT_BTN = (By.XPATH, "//button[text()='Выход']") #Кнопка "Выход" из личного кабинета
-
+    
     #ФОРМА ВХОДА
     EMAIL_INPUT = (By.XPATH, "//input[@name='name']") #Поле "Имя" в форме входа в аккаунт
     PASSWORD_INPUT = (By.XPATH, "//input[@name='Пароль']") #Поле "Пароль" в форме входа в аккаунт
@@ -27,7 +28,7 @@ class Locators:
 
     #ВОССТАНОВЛЕНИЕ ПАРОЛЯ
     FORGOT_PASSWORD_LINK = (By.XPATH, "//a[@href='/forgot-password']") #Ссылка на востановление пароля
-    INPUT_LINK = (By.XPATH, "//a[@href='/login']") #Ссылка перехода на форму входа
+    INPUT_LINK = (By.XPATH, "//a[@href='/login']") #Кнопка "Войти" 
     RECOVERY_HEADER = (By.XPATH, "//h2[text()='Восстановление пароля']") #Форма восстановления пароля
 
     #МЕНЮ НА ГЛАВНОЙ СТРАНИЦЕ
