@@ -2,7 +2,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions
 from selenium.webdriver.support.wait import WebDriverWait
 from locators import Locators
-class TestRegistration:
+class TestRegistrationError:
     #Перейди на сайт
     def test_user_error_password(self, driver, user_error_password):
         #Найти кнопку "Войти в аккаунт" и кликнуть по ней

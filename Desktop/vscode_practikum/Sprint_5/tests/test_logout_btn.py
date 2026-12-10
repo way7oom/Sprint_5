@@ -2,7 +2,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions
 from selenium.webdriver.support.wait import WebDriverWait
 from locators import Locators
-class TestRegistration:
+class TestLogout:
     #Перейди на сайт
     def test_reg_user(self, driver, reg_user):
 
